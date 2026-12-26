@@ -64,7 +64,7 @@ If the user's machine has global hooks (`~/.claude/hooks`), leave them alone and
      ```
    - If there will be tests, make `tests/run.py` the single entry point; /close-out looks for it.
    - Rewrite the `NOW.md` "Next ONE step" for the first task the user gave, then `python3 .claude/hooks/now_check.py NOW.md` → OK.
-5. **Report to the user** (≤12 lines, plain language): what was installed, what you verified (with command output), that the first commit hasn't been made yet,
+5. **Report to the user** (short, plain language): what was installed, what you verified (with command output), that the first commit hasn't been made yet,
    and one action: "open a new chat in this folder; NOW.md should appear on start". You can't have verified that the hooks really run in a new chat
    before that chat is opened — say "not verified".
 

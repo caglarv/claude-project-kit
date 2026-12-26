@@ -11,7 +11,7 @@ Independent of the user's other projects; do not touch them.
   if the chat and the files disagree, the files + `git status` win.
 
 ## While working
-- Summarise every finding FIRST in plain everyday language (3-5 sentences: what happened, why it matters, where things stand); technical detail after.
+- Open a finding with what happened, why it matters and where things stand, in plain words; technical detail after.
 - Before writing a claim, `grep -n "<word>" RULES.md` (§2 table). Before saying "new finding", `grep -n <topic> evidence/INDEX.md`.
 - "Done / passed / saved" only after seeing the command output; if you didn't see it, say "not verified". The Stop hook logs unproven claims.
 - Deferred work and ideas → `TODO.md`. Any step that spends money / goes outside / can't be undone = first ≈ cost + the user's approval.

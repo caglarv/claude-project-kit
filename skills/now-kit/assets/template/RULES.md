@@ -7,7 +7,7 @@ Source: now-kit skill ({{DATE}}); the layout is generalised from two real projec
 
 | file | role | rule |
 |---|---|---|
-| `NOW.md` (root) | "What now?" — the hook prints it automatically on start | **≤40 lines · overwritten** · `# NOW · YYYY-MM-DD · commit <hash\|none>` + 8 sections: Active task ≤2 · Next ONE step ≤3 · Pending ≤6 · Scheduled ≤2 (`- YYYY-MM-DD: task`) · Background debt ≤3 · Dead ends ≤5 · MISTAKES I MADE ≤5 · Saved to memory ≤1. NO history/rationale/tables; "LATEST", "(old:" FORBIDDEN. Checker: `.claude/hooks/now_check.py` |
+| `NOW.md` (root) | "What now?" — the hook prints it automatically on start | **≤40 lines · overwritten** · `# NOW · YYYY-MM-DD · commit <hash\|none>` + 8 sections: Active task ≤2 · Next ONE step ≤3 · Pending ≤6 · Scheduled ≤2 (`- YYYY-MM-DD: task`) · Background debt ≤3 · Dead ends ≤5 · MISTAKES I MADE ≤5 · Saved to memory ≤1. No history, rationale, tables, "LATEST" or "(old:" — the hook prints this file into every chat. Checker: `.claude/hooks/now_check.py` |
 | `resume_prompt.md` (root) | opening prompt to paste into a client without hooks | produced by `close.py finish`, overwritten, a single file |
 | `RULES.md` (this file) | fixed rules + the full lessons list | opened with grep; changed only by the user's decision |
 | `CLAUDE.md` (root) | short instructions loaded every session | ≤30 lines; rules go to RULES, not here |
@@ -53,7 +53,6 @@ Is every number labelled · are both sides of every comparison in the same unit/
 
 - If there are tests, run them after every change and at close-out. A passing test is not proof — revert the fix and show the test fails.
 - **Paid-run order:** small trial → see the result → state ≈ cost → the user's approval at that moment → full run. Every run has a cap.
-- Summarise every finding FIRST in everyday language (3-5 sentences), technical detail after. Answers ≤12 lines, ask for one action.
 - Read NOW.md from the top before editing it — another session may be running at the same time.
 - After every sub-agent: `git diff --stat` + check data files for "did old records disappear".
 - Project-specific rules never go into **global** `~/.claude/hooks`.

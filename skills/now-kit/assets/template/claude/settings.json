@@ -9,7 +9,8 @@
       "Read(*.pem)",
       "Read(id_rsa)",
       "Read(id_ecdsa)",
-      "Read(id_ed25519)"
+      "Read(id_ed25519)",
+      "Bash(git clean*)"
     ]
   },
   "hooks": {

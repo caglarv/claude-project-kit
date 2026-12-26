@@ -200,7 +200,7 @@ def hook_problems(target: str) -> list:
 
 
 def deny_note(target: str) -> str:
-    """The secret-file deny rules are advice, not a failure: a project may want Claude to edit its .env."""
+    """The deny rules (secret files, git clean) are advice, not a failure: a project may want Claude to edit its .env."""
     want = template_settings().get("permissions", {}).get("deny", [])
     try:
         have = json.load(open(os.path.join(target, ".claude", "settings.json"), encoding="utf-8"))
@@ -209,9 +209,9 @@ def deny_note(target: str) -> str:
         have = []
     gone = [r for r in want if r not in have]
     if gone:
-        print("note: settings.json lacks the kit's secret-file deny rules, so Claude can read them: " + ", ".join(gone)
+        print("note: settings.json lacks these deny rules of the kit, so Claude Code won't block them: " + ", ".join(gone)
               + f" (merge the 'permissions' block from {os.path.join(TEMPLATE, 'claude', 'settings.json')} if you want them)")
-    return f"secret-file deny rules {len(want) - len(gone)}/{len(want)}"
+    return f"deny rules {len(want) - len(gone)}/{len(want)}"
 
 
 def check_ignores(repo: str) -> list:
