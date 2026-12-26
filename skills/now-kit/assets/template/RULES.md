@@ -9,7 +9,7 @@ Source: now-kit skill ({{DATE}}); the layout is generalised from two real projec
 |---|---|---|
 | `NOW.md` (root) | "What now?" — the hook prints it automatically on start | **≤40 lines · overwritten** · `# NOW · YYYY-MM-DD · commit <hash\|none>` + 8 sections: Active task ≤2 · Next ONE step ≤3 · Pending ≤6 · Scheduled ≤2 (`- YYYY-MM-DD: task`) · Background debt ≤3 · Dead ends ≤5 · MISTAKES I MADE ≤5 · Saved to memory ≤1. No history, rationale, tables, "LATEST" or "(old:" — the hook prints this file into every chat. Checker: `.claude/hooks/now_check.py` |
 | `resume_prompt.md` (root) | opening prompt to paste into a client without hooks | produced by `close.py finish`, overwritten, a single file |
-| `RULES.md` (this file) | fixed rules + the full lessons list | opened with grep; changed only by the user's decision |
+| `RULES.md` (this file) | fixed rules + the full lessons list | opened with grep; /close-out adds lessons to §6 on its own, every other section changes only by the user's decision |
 | `CLAUDE.md` (root) | short instructions loaded every session | ≤30 lines; rules go to RULES, not here |
 | `evidence/INDEX.md` + `evidence/*R-{{PREFIX}}-NN*` | decision + evidence index, **permanent** history | rows are never deleted, invalid ones get `~~stale~~` + a pointer · at close-out check this session's receipts are listed |
 | `evidence/now_archive/` | old NOW files | not loaded by default, grep it |
